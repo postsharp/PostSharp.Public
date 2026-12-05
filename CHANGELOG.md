@@ -2,6 +2,24 @@
 
 All notable changes to PostSharp are documented here.
 
+## [2027.0.10-rc] - 2026-12-05
+
+Release candidate of PostSharp 2027.0, based on 2027.0.9-preview. The next builds of this version contain only fixes before general availability.
+
+### Fixes
+- A build that fails with PS0242 because no license is registered now shows a toast notification (#348)
+
+## [2027.0.9-preview] - 2026-12-02
+
+Based on 2027.0.8-preview and 2026.0.20.
+
+### Breaking Changes
+- Compiler SDK: `FieldDefDeclarationCollection` and `FieldRefDeclarationCollection` are no longer uniquely named; add-ins must be recompiled (#347)
+
+### Fixes
+- The aspect weaver no longer fails with a message-less `ArgumentException` when a method pointcut returns a member of a type with several fields of the same name (#347)
+- Forward-ported from 2026.0.20: no NU1903 warnings against `Microsoft.DiaSymReader.Native` (#153)
+
 ## [2027.0.8-preview] - 2026-11-25
 
 Eighth and final preview of PostSharp 2027.0, based on 2027.0.7-preview. The next build of this version is the release candidate.
