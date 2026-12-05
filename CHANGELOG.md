@@ -4,7 +4,7 @@ All notable changes to PostSharp are documented here.
 
 ## [2027.0.10-rc] - 2026-12-05
 
-Release candidate of PostSharp 2027.0, based on 2027.0.9-preview. The next builds of this version contain only fixes before general availability.
+Release candidate of PostSharp 2027.0, based on 2027.0.9-preview. For the consolidated list of changes, see [What's New in PostSharp 2027.0](https://doc.postsharp.net/postsharp/preview/introduction/whats-new/2027-0).
 
 ### Fixes
 - A build that fails with PS0242 because no license is registered now shows a toast notification (#348)
