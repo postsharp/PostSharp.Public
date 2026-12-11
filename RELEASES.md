@@ -38,3 +38,4 @@ GitHub releases page orders them chronologically.
 - v2026.0.20 (2026-12-02)
 - v2027.0.9-preview (2026-12-02)
 - v2027.0.10-rc (2026-12-05)
+- v2027.0.11-rc (2026-12-11)
