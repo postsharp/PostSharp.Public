@@ -2,6 +2,17 @@
 
 All notable changes to PostSharp are documented here.
 
+## [2027.0.11-rc] - 2026-12-11
+
+Release candidate of PostSharp 2027.0, based on 2027.0.10-rc. Adds support for the multithreaded mode of MSBuild (`dotnet build -mt`).
+
+### Enhancements
+- Under `dotnet build -mt`, the PostSharp MSBuild tasks now run in the build process instead of a separate task host process per project (#350)
+
+### Fixes
+- Under `dotnet build -mt`, PostSharp no longer skips weaving silently (#349)
+- Concurrent PostSharp builds in one process no longer fail with `Collection was modified` in `InstalledFrameworksFileBuilder` (#351)
+
 ## [2027.0.10-rc] - 2026-12-05
 
 Release candidate of PostSharp 2027.0, based on 2027.0.9-preview. For the consolidated list of changes, see [What's New in PostSharp 2027.0](https://doc.postsharp.net/postsharp/preview/introduction/whats-new/2027-0).
